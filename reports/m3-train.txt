@@ -1,0 +1,40 @@
+mobilenet_v2 lastblock on cpu: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.344  val acc 0.607  val macro-F1 0.584  147s *
+epoch  2  train acc 0.667  val acc 0.744  val macro-F1 0.719  143s *
+epoch  3  train acc 0.751  val acc 0.799  val macro-F1 0.772  137s *
+epoch  4  train acc 0.791  val acc 0.811  val macro-F1 0.784  142s *
+epoch  5  train acc 0.803  val acc 0.820  val macro-F1 0.804  167s *
+epoch  6  train acc 0.816  val acc 0.827  val macro-F1 0.802  161s
+epoch  7  train acc 0.822  val acc 0.835  val macro-F1 0.812  168s *
+epoch  8  train acc 0.833  val acc 0.844  val macro-F1 0.825  161s *
+epoch  9  train acc 0.840  val acc 0.838  val macro-F1 0.822  210s
+epoch 10  train acc 0.842  val acc 0.856  val macro-F1 0.833  205s *
+epoch 11  train acc 0.846  val acc 0.849  val macro-F1 0.830  234s
+epoch 12  train acc 0.852  val acc 0.851  val macro-F1 0.831  266s
+epoch 13  train acc 0.855  val acc 0.856  val macro-F1 0.837  233s *
+epoch 14  train acc 0.853  val acc 0.853  val macro-F1 0.832  223s
+epoch 15  train acc 0.852  val acc 0.853  val macro-F1 0.831  241s
+best val macro-F1 0.837; saved runs\mobilenet_v2-lastblock\best.pt
+efficientnet_b0 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.238  val acc 0.469  val macro-F1 0.435  252s *
+epoch  2  train acc 0.566  val acc 0.643  val macro-F1 0.602  218s *
+epoch  3  train acc 0.667  val acc 0.716  val macro-F1 0.678  219s *
+epoch  4  train acc 0.717  val acc 0.739  val macro-F1 0.708  197s *
+epoch  5  train acc 0.739  val acc 0.767  val macro-F1 0.749  198s *
+epoch  6  train acc 0.750  val acc 0.774  val macro-F1 0.748  193s
+epoch  7  train acc 0.762  val acc 0.790  val macro-F1 0.773  240s *
+epoch  8  train acc 0.777  val acc 0.797  val macro-F1 0.776  264s *
+epoch  9  train acc 0.772  val acc 0.801  val macro-F1 0.779  297s *
+epoch 10  train acc 0.784  val acc 0.807  val macro-F1 0.788  305s *
+epoch 11  train acc 0.787  val acc 0.807  val macro-F1 0.787  306s
+epoch 12  train acc 0.784  val acc 0.810  val macro-F1 0.790  270s *
+epoch 13  train acc 0.787  val acc 0.805  val macro-F1 0.788  253s
+epoch 14  train acc 0.793  val acc 0.805  val macro-F1 0.783  212s
+epoch 15  train acc 0.782  val acc 0.811  val macro-F1 0.792  246s *
+best val macro-F1 0.792; saved runs\efficientnet_b0-lastblock\best.pt
+resnet50 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.888  val acc 1.000  val macro-F1 1.000  438s *
+epoch  2  train acc 0.853  val acc 1.000  val macro-F1 1.000  411s
+epoch  3  train acc 0.861  val acc 1.000  val macro-F1 1.000  411s
+epoch  4  train acc 0.890  val acc 1.000  val macro-F1 1.000  372s
+epoch  5  train acc 0.963  val acc 1.000  val macro-F1 1.000  401s

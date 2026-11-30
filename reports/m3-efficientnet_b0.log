@@ -1,0 +1,17 @@
+efficientnet_b0 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.580  val acc 0.805  val macro-F1 0.786  246s *
+epoch  2  train acc 0.794  val acc 0.832  val macro-F1 0.815  244s *
+epoch  3  train acc 0.821  val acc 0.851  val macro-F1 0.834  236s *
+epoch  4  train acc 0.852  val acc 0.862  val macro-F1 0.845  203s *
+epoch  5  train acc 0.867  val acc 0.866  val macro-F1 0.851  158s *
+epoch  6  train acc 0.881  val acc 0.874  val macro-F1 0.857  183s *
+epoch  7  train acc 0.888  val acc 0.872  val macro-F1 0.860  176s *
+epoch  8  train acc 0.898  val acc 0.875  val macro-F1 0.861  138s *
+epoch  9  train acc 0.899  val acc 0.886  val macro-F1 0.873  141s *
+epoch 10  train acc 0.906  val acc 0.887  val macro-F1 0.874  144s *
+epoch 11  train acc 0.906  val acc 0.883  val macro-F1 0.867  142s
+epoch 12  train acc 0.910  val acc 0.884  val macro-F1 0.869  144s
+epoch 13  train acc 0.914  val acc 0.885  val macro-F1 0.871  148s
+epoch 14  train acc 0.917  val acc 0.890  val macro-F1 0.879  145s *
+epoch 15  train acc 0.905  val acc 0.886  val macro-F1 0.869  142s
+best val macro-F1 0.879; saved runs\efficientnet_b0-lastblock\best.pt

@@ -1,0 +1,17 @@
+resnet50 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.545  val acc 0.757  val macro-F1 0.731  405s *
+epoch  2  train acc 0.795  val acc 0.824  val macro-F1 0.799  400s *
+epoch  3  train acc 0.867  val acc 0.849  val macro-F1 0.829  415s *
+epoch  4  train acc 0.901  val acc 0.874  val macro-F1 0.856  463s *
+epoch  5  train acc 0.925  val acc 0.879  val macro-F1 0.864  370s *
+epoch  6  train acc 0.934  val acc 0.878  val macro-F1 0.861  379s
+epoch  7  train acc 0.950  val acc 0.885  val macro-F1 0.866  388s *
+epoch  8  train acc 0.952  val acc 0.887  val macro-F1 0.869  380s *
+epoch  9  train acc 0.965  val acc 0.891  val macro-F1 0.875  375s *
+epoch 10  train acc 0.962  val acc 0.889  val macro-F1 0.873  301s
+epoch 11  train acc 0.968  val acc 0.894  val macro-F1 0.877  292s *
+epoch 12  train acc 0.970  val acc 0.894  val macro-F1 0.876  371s
+epoch 13  train acc 0.969  val acc 0.898  val macro-F1 0.880  389s *
+epoch 14  train acc 0.969  val acc 0.898  val macro-F1 0.880  396s *
+epoch 15  train acc 0.968  val acc 0.891  val macro-F1 0.875  391s
+best val macro-F1 0.880; saved runs\resnet50-lastblock\best.pt

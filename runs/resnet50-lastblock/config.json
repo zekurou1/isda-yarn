@@ -1,0 +1,15 @@
+{
+ "model": "resnet50",
+ "mode": "lastblock",
+ "epochs": 15,
+ "batch": 32,
+ "lr": 0.01,
+ "device": "cuda",
+ "aug": "basic",
+ "data": "/kaggle/input/datasets/vincegaurano/isda-yarn-data-20/isda-yarn/data/filtered",
+ "out": "runs/resnet50-lastblock",
+ "seed": 42,
+ "workers": 2,
+ "no_pretrained": false,
+ "device_used": "cuda"
+}

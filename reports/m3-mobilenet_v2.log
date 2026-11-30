@@ -1,0 +1,17 @@
+mobilenet_v2 lastblock on cpu: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.605  val acc 0.794  val macro-F1 0.776  135s *
+epoch  2  train acc 0.818  val acc 0.846  val macro-F1 0.825  149s *
+epoch  3  train acc 0.868  val acc 0.857  val macro-F1 0.845  164s *
+epoch  4  train acc 0.887  val acc 0.872  val macro-F1 0.851  147s *
+epoch  5  train acc 0.911  val acc 0.863  val macro-F1 0.857  126s *
+epoch  6  train acc 0.927  val acc 0.888  val macro-F1 0.874  134s *
+epoch  7  train acc 0.929  val acc 0.883  val macro-F1 0.871  138s
+epoch  8  train acc 0.948  val acc 0.887  val macro-F1 0.873  136s
+epoch  9  train acc 0.956  val acc 0.894  val macro-F1 0.880  155s *
+epoch 10  train acc 0.959  val acc 0.908  val macro-F1 0.899  141s *
+epoch 11  train acc 0.963  val acc 0.903  val macro-F1 0.893  142s
+epoch 12  train acc 0.959  val acc 0.908  val macro-F1 0.897  145s
+epoch 13  train acc 0.965  val acc 0.909  val macro-F1 0.900  163s *
+epoch 14  train acc 0.968  val acc 0.906  val macro-F1 0.895  160s
+epoch 15  train acc 0.961  val acc 0.902  val macro-F1 0.891  146s
+best val macro-F1 0.900; saved runs\mobilenet_v2-lastblock\best.pt

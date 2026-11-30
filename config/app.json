@@ -1,0 +1,12 @@
+{
+ "run": "runs/efficientnet_b0-full-strong",
+ "threshold": 0.6398,
+ "tuned_on": "validation only (provisional until the out-of-list photos exist)",
+ "report": {
+  "threshold": 0.6398,
+  "keep_correct": 0.95,
+  "val_answered": 0.9047619047619048,
+  "val_accuracy_when_answered": 0.9614890885750963,
+  "val_wrong_rejected": 0.5833333333333334
+ }
+}

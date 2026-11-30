@@ -1,0 +1,65 @@
+{
+ "ref": "baseline-logreg",
+ "pairs": {
+  "mobilenet_v2-lastblock": {
+   "ref_only_right": 35,
+   "other_only_right": 38,
+   "p_value": 0.8151212352249975,
+   "acc_diff": -0.0034843205574913716,
+   "acc_diff_95ci": [
+    -0.023228803716608626,
+    0.016260162601625994
+   ]
+  },
+  "efficientnet_b0-lastblock": {
+   "ref_only_right": 51,
+   "other_only_right": 45,
+   "p_value": 0.6100682661051768,
+   "acc_diff": 0.006968641114982521,
+   "acc_diff_95ci": [
+    -0.015098722415795574,
+    0.029036004645760838
+   ]
+  },
+  "resnet50-lastblock": {
+   "ref_only_right": 42,
+   "other_only_right": 55,
+   "p_value": 0.22287765458337627,
+   "acc_diff": -0.015098722415795685,
+   "acc_diff_95ci": [
+    -0.03716608594657378,
+    0.008130081300812941
+   ]
+  },
+  "mobilenet_v2-full-strong": {
+   "ref_only_right": 33,
+   "other_only_right": 46,
+   "p_value": 0.17661055306016413,
+   "acc_diff": -0.015098722415795685,
+   "acc_diff_95ci": [
+    -0.03484320557491294,
+    0.005807200929152101
+   ]
+  },
+  "efficientnet_b0-full-strong": {
+   "ref_only_right": 31,
+   "other_only_right": 65,
+   "p_value": 0.0006747185703333388,
+   "acc_diff": -0.03948896631823462,
+   "acc_diff_95ci": [
+    -0.061556329849012714,
+    -0.017421602787456414
+   ]
+  },
+  "resnet50-full-strong": {
+   "ref_only_right": 25,
+   "other_only_right": 65,
+   "p_value": 2.966452922520188e-05,
+   "acc_diff": -0.04645760743321725,
+   "acc_diff_95ci": [
+    -0.06736353077816493,
+    -0.024390243902439046
+   ]
+  }
+ }
+}

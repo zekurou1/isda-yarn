@@ -1,0 +1,26 @@
+{
+  "_note": "Rule B (Vince, 2026-11-05): primarily freshwater per FishBase. Perch dropped (European/yellow perch, not Philippine; Vince 2026-11-05). Mudfish and Snakehead kept separate (Vince 2026-11-05). 2026-11-24 (Vince): Green Spotted Puffer and Long-Snouted Pipefish dropped; FishBase has no Philippine record for either (outputs/research/2026-11-24-isda-yarn-species-trade/findings.md). 20 classes.",
+  "keep": [
+    "Big Head Carp",
+    "Black Spotted Barb",
+    "Catfish",
+    "Climbing Perch",
+    "Glass Perchlet",
+    "Gold Fish",
+    "Gourami",
+    "Grass Carp",
+    "Indian Carp",
+    "Jaguar Gapote",
+    "Janitor Fish",
+    "Knifefish",
+    "Mosquito Fish",
+    "Mudfish",
+    "Pangasius",
+    "Silver Barb",
+    "Silver Carp",
+    "Silver Perch",
+    "Snakehead",
+    "Tilapia"
+  ],
+  "merge": {}
+}

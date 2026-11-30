@@ -1,0 +1,15 @@
+{
+ "model": "mobilenet_v2",
+ "mode": "lastblock",
+ "epochs": 15,
+ "batch": 32,
+ "lr": 0.01,
+ "device": "cpu",
+ "aug": "basic",
+ "data": "data/original20",
+ "out": "runs/leaky-mobilenet_v2",
+ "seed": 42,
+ "workers": 0,
+ "no_pretrained": false,
+ "device_used": "cpu"
+}

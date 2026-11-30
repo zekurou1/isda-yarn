@@ -1,0 +1,45 @@
+{
+ "ref": "efficientnet_b0-full-strong",
+ "pairs": {
+  "mobilenet_v2-full-strong": {
+   "ref_only_right": 40,
+   "other_only_right": 20,
+   "p_value": 0.01348929373119186,
+   "acc_diff": 0.021953896816685026,
+   "acc_diff_95ci": [
+    0.005488474204171201,
+    0.039517014270032846
+   ]
+  },
+  "resnet50-full-strong": {
+   "ref_only_right": 35,
+   "other_only_right": 34,
+   "p_value": 1.0,
+   "acc_diff": 0.001097694840834218,
+   "acc_diff_95ci": [
+    -0.016465422612513714,
+    0.01866081229418226
+   ]
+  },
+  "mobilenet_v2-lastblock": {
+   "ref_only_right": 47,
+   "other_only_right": 18,
+   "p_value": 0.0004221303234752052,
+   "acc_diff": 0.03183315038419321,
+   "acc_diff_95ci": [
+    0.014270032930845278,
+    0.04829857299670692
+   ]
+  },
+  "baseline-logreg": {
+   "ref_only_right": 60,
+   "other_only_right": 22,
+   "p_value": 3.231712619889761e-05,
+   "acc_diff": 0.04171240395170139,
+   "acc_diff_95ci": [
+    0.021953896816685026,
+    0.06147091108671787
+   ]
+  }
+ }
+}

@@ -1,0 +1,94 @@
+class,split,images,unreadable,mean_w,mean_h
+Bangus,train,171,0,629,385
+Bangus,val,52,0,719,429
+Bangus,test,34,0,483,316
+Big Head Carp,train,201,0,535,309
+Big Head Carp,val,63,0,592,320
+Big Head Carp,test,43,0,454,261
+Black Spotted Barb,train,200,0,364,213
+Black Spotted Barb,val,63,0,451,244
+Black Spotted Barb,test,40,0,364,211
+Catfish,train,314,0,549,320
+Catfish,val,97,0,556,297
+Catfish,test,62,0,529,354
+Climbing Perch,train,152,0,609,438
+Climbing Perch,val,48,0,565,404
+Climbing Perch,test,30,0,607,466
+Fourfinger Threadfin,train,191,0,455,254
+Fourfinger Threadfin,val,60,0,496,283
+Fourfinger Threadfin,test,38,0,367,206
+Freshwater Eel,train,271,0,664,383
+Freshwater Eel,val,84,0,729,460
+Freshwater Eel,test,55,0,665,372
+Glass Perchlet,train,397,0,292,180
+Glass Perchlet,val,124,0,262,163
+Glass Perchlet,test,77,0,299,187
+Goby,train,607,0,544,387
+Goby,val,189,0,563,382
+Goby,test,124,0,543,409
+Gold Fish,train,206,0,524,383
+Gold Fish,val,65,0,419,333
+Gold Fish,test,41,0,536,429
+Gourami,train,311,0,393,247
+Gourami,val,97,0,382,236
+Gourami,test,63,0,368,229
+Grass Carp,train,1212,0,811,609
+Grass Carp,val,378,0,725,564
+Grass Carp,test,238,0,856,646
+Green Spotted Puffer,train,110,0,382,269
+Green Spotted Puffer,val,34,0,482,328
+Green Spotted Puffer,test,22,0,362,256
+Indian Carp,train,262,0,984,807
+Indian Carp,val,81,0,697,623
+Indian Carp,test,53,0,1094,880
+Indo-Pacific Tarpon,train,186,0,478,300
+Indo-Pacific Tarpon,val,57,0,363,231
+Indo-Pacific Tarpon,test,39,0,528,342
+Jaguar Gapote,train,229,0,391,252
+Jaguar Gapote,val,72,0,442,289
+Jaguar Gapote,test,44,0,488,328
+Janitor Fish,train,286,0,426,299
+Janitor Fish,val,89,0,396,285
+Janitor Fish,test,58,0,343,249
+Knifefish,train,318,0,421,254
+Knifefish,val,100,0,467,277
+Knifefish,test,65,0,465,290
+Long-Snouted Pipefish,train,256,0,293,184
+Long-Snouted Pipefish,val,81,0,286,182
+Long-Snouted Pipefish,test,52,0,301,176
+Mosquito Fish,train,254,0,380,223
+Mosquito Fish,val,80,0,383,234
+Mosquito Fish,test,51,0,361,217
+Mudfish,train,189,0,641,408
+Mudfish,val,60,0,629,379
+Mudfish,test,34,0,568,400
+Mullet,train,174,0,562,327
+Mullet,val,55,0,650,379
+Mullet,test,38,0,577,330
+Pangasius,train,193,0,466,295
+Pangasius,val,61,0,427,278
+Pangasius,test,38,0,460,281
+Perch,train,293,0,621,425
+Perch,val,91,0,582,386
+Perch,test,60,0,655,451
+Scat Fish,train,154,0,268,190
+Scat Fish,val,48,0,282,208
+Scat Fish,test,33,0,261,194
+Silver Barb,train,329,0,372,252
+Silver Barb,val,105,0,393,264
+Silver Barb,test,64,0,355,251
+Silver Carp,train,238,0,1480,1161
+Silver Carp,val,75,0,1428,1128
+Silver Carp,test,48,0,1681,1285
+Silver Perch,train,285,0,566,393
+Silver Perch,val,88,0,552,394
+Silver Perch,test,57,0,637,448
+Snakehead,train,232,0,372,230
+Snakehead,val,72,0,345,215
+Snakehead,test,47,0,376,218
+Tenpounder,train,277,0,439,211
+Tenpounder,val,87,0,517,245
+Tenpounder,test,56,0,495,235
+Tilapia,train,294,0,712,449
+Tilapia,val,95,0,873,546
+Tilapia,test,56,0,520,348

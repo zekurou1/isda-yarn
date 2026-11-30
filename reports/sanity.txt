@@ -1,0 +1,9 @@
+mobilenet_v2 lastblock on cpu: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.344  val acc 0.607  val macro-F1 0.584  127s *
+best val macro-F1 0.584; saved runs\sanity-mobilenet_v2\best.pt
+efficientnet_b0 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.039  val acc 0.033  val macro-F1 0.034  136s *
+best val macro-F1 0.034; saved runs\sanity-efficientnet_b0\best.pt
+resnet50 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.029  val acc 0.024  val macro-F1 0.022  223s *
+best val macro-F1 0.022; saved runs\sanity-resnet50\best.pt

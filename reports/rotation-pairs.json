@@ -1,0 +1,1132 @@
+[
+ {
+  "rotated": "data\\filtered\\train\\Black Spotted Barb\\test__Picture7.jpg",
+  "rot_split": "train",
+  "rot_class": "Black Spotted Barb",
+  "match": "data\\filtered\\train\\Knifefish\\train__fsdfsdfds.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -30
+ },
+ {
+  "rotated": "data\\filtered\\train\\Catfish\\train__Catfish 4.jpg",
+  "rot_split": "train",
+  "rot_class": "Catfish",
+  "match": "data\\filtered\\train\\Jaguar Gapote\\train__Picture1194.jpg",
+  "match_split": "train",
+  "match_class": "Jaguar Gapote",
+  "dist": 10,
+  "angle": -21
+ },
+ {
+  "rotated": "data\\filtered\\train\\Climbing Perch\\train__Climbing perch 006.jpg",
+  "rot_split": "train",
+  "rot_class": "Climbing Perch",
+  "match": "data\\filtered\\train\\Knifefish\\train__dfsdgsg.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 8,
+  "angle": -21
+ },
+ {
+  "rotated": "data\\filtered\\train\\Glass Perchlet\\train__Picture639.jpg",
+  "rot_split": "train",
+  "rot_class": "Glass Perchlet",
+  "match": "data\\filtered\\train\\Knifefish\\train__Clown Featherback 6.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": 45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Glass Perchlet\\train__Picture643.jpg",
+  "rot_split": "train",
+  "rot_class": "Glass Perchlet",
+  "match": "data\\filtered\\train\\Grass Carp\\train__cdbc4ed4-ae8f-42f0-bc36-e3ccb30e4414-450mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 27
+ },
+ {
+  "rotated": "data\\filtered\\train\\Glass Perchlet\\val__Glass Perchlet 41.jpg",
+  "rot_split": "train",
+  "rot_class": "Glass Perchlet",
+  "match": "data\\filtered\\test\\Big Head Carp\\train__Big Head Carp 126.jpg",
+  "match_split": "test",
+  "match_class": "Big Head Carp",
+  "dist": 10,
+  "angle": 12
+ },
+ {
+  "rotated": "data\\filtered\\train\\Gold Fish\\train__CommonCarp_167_jpg.rf.92420ba2beffdd4a691742fdf960c16b.jpg",
+  "rot_split": "train",
+  "rot_class": "Gold Fish",
+  "match": "data\\filtered\\train\\Mosquito Fish\\train__Picture430.jpg",
+  "match_split": "train",
+  "match_class": "Mosquito Fish",
+  "dist": 10,
+  "angle": 18
+ },
+ {
+  "rotated": "data\\filtered\\train\\Gold Fish\\train__Goldfish 065.jpg",
+  "rot_split": "train",
+  "rot_class": "Gold Fish",
+  "match": "data\\filtered\\train\\Jaguar Gapote\\train__Picture1171.jpg",
+  "match_split": "train",
+  "match_class": "Jaguar Gapote",
+  "dist": 10,
+  "angle": -15
+ },
+ {
+  "rotated": "data\\filtered\\train\\Gourami\\train__Gourami 47.jpg",
+  "rot_split": "train",
+  "rot_class": "Gourami",
+  "match": "data\\filtered\\train\\Gourami\\train__Picture194.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 8,
+  "angle": 42
+ },
+ {
+  "rotated": "data\\filtered\\train\\Gourami\\train__Gourami 48.jpg",
+  "rot_split": "train",
+  "rot_class": "Gourami",
+  "match": "data\\filtered\\train\\Pangasius\\train__Picture649.jpg",
+  "match_split": "train",
+  "match_class": "Pangasius",
+  "dist": 10,
+  "angle": -45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Gourami\\train__Picture210.jpg",
+  "rot_split": "train",
+  "rot_class": "Gourami",
+  "match": "data\\filtered\\test\\Grass Carp\\train__664e0349-0fe2-4893-8709-dfcd948f0a28-230mm.jpg",
+  "match_split": "test",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": 45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__127678-0mm.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__69249b50-f9a4-4c8f-bc51-e700955429dc-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": 21
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__c1371b17-5400-40d4-9db2-28fe44d7171f-1040mm.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__56f0f26b-cef4-4266-964e-96aa81327803-950mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 9
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__Carp 49.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__46095-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_119_jpg.rf.2c531cc48381bcf8fa790d95552b6045.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\test\\Tilapia\\train__Picture22.jpg",
+  "match_split": "test",
+  "match_class": "Tilapia",
+  "dist": 10,
+  "angle": 9
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_12_jpg.rf.1bd3dbeeaaefa1bc6f2866f81dbfaf32.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture148.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": 63
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Silver Barb\\train__Picture158.jpg",
+  "match_split": "train",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": 12
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_145_jpg.rf.19958dc47ef4260ddbb4bd158c537e71.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Gold Fish\\train__Goldfish 108.jpg",
+  "match_split": "train",
+  "match_class": "Gold Fish",
+  "dist": 10,
+  "angle": -54
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_150_jpg.rf.b1f3f5812b16d4030e9100e7b19ee404.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Picture91.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_163_jpg.rf.933c9bdb99ac539f7669f28864d739dd.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture73.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": 51
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_181_jpg.rf.604e4bc0cff445010b269588a3cd7e24.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_123_jpg.rf.05336239cad05901f47916f3f9cb4ce5.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_21_jpg.rf.ebce694effd613ae4853203c28c11c1d.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla_120_jpg.rf.56800ba43f11a326d0fa2ff40fc48ce0.jpg",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 15
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_35_jpg.rf.fe0f19c2d8bd4b1acd964c18d8483a11.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Gourami 80.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 90
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_43_jpg.rf.ed901145be52507ded47522a798da9a7.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_61_jpg.rf.e7106c930eef3bc9db7a86a168625539.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_61_jpg.rf.e7106c930eef3bc9db7a86a168625539.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_43_jpg.rf.ed901145be52507ded47522a798da9a7.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 4,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_74_jpg.rf.0e32aa73d4a0d77188ae09f43cf43f13.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\val__Picture945.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 10,
+  "angle": -66
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_78_jpg.rf.54d96edf715f83863e38fe44302cc9d3.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\test\\Gourami\\train__Picture19.jpg",
+  "match_split": "test",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": -87
+ },
+ {
+  "rotated": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_99_jpg.rf.0c781fc3b1ff8dc372664ca81bd17424.jpg",
+  "rot_split": "train",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_38_jpg.rf.75a0592337ee2b7be28b7b517909ea7b.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 18
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_100_jpg.rf.fcbb3bbf816aa35c0d0c94a1548a35a7.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_123_jpg.rf.05336239cad05901f47916f3f9cb4ce5.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 6,
+  "angle": -24
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_116_jpg.rf.600f1be08e30317837b3ed84ffff75e8.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__7f588e3a-f6d5-4e00-9296-8ab04f45dea4-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_118_jpg.rf.5a7f259e1ce6934b41b126b342d76d2e.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__7f588e3a-f6d5-4e00-9296-8ab04f45dea4-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": 57
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_120_jpg.rf.56800ba43f11a326d0fa2ff40fc48ce0.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__7f588e3a-f6d5-4e00-9296-8ab04f45dea4-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": 87
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_124_jpg.rf.5eab74aaa74536c243dfe2d8d82afb89.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla_155_jpg.rf.4d6e342c4ce28c75760fa0c97c818236.jpg",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -12
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_125_jpg.rf.0141835c83753a72be41f46c136dffe2.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla_155_jpg.rf.4d6e342c4ce28c75760fa0c97c818236.jpg",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -42
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_127_jpg.rf.ff95d414453d5646e47a3953281422ec.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla_155_jpg.rf.4d6e342c4ce28c75760fa0c97c818236.jpg",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 18
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_129_jpg.rf.0f38bea7d5ed8b6f3882b35eefbb4859.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla_155_jpg.rf.4d6e342c4ce28c75760fa0c97c818236.jpg",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 48
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_144_jpg.rf.1d2e29ab90a73f213c8ca8092434938c.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Gourami 80.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 27
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_147_jpg.rf.c0110e1e647ae3c5eee10f7975c58be0.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Gourami 80.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 57
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_149_jpg.rf.cbc044acb0ccc949e2bb12f58ec0261e.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Gourami 80.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 87
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_157_jpg.rf.c2010852c69451c1f2f854d8cc4af828.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__ee24d695-45e3-40d5-8e14-5bcab359a4eb-490mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": -84
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_159_jpg.rf.5a711103f1d0c9ae0bdc84302c7917f9.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__ee24d695-45e3-40d5-8e14-5bcab359a4eb-490mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": -54
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_194_jpg.rf.845a8a748080385e2f24a2b807941e39.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -57
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_195_jpg.rf.5d8985e55f8a82dfe83a9d0b3b738b2c.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -87
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_36_jpg.rf.d34c04f6667286f9a7b3a10cdb7754e6.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Catla_95_jpg.rf.38c663209a9af059420dac6973dafe2a.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 8,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_96_jpg.rf.9b7a7306abd1c653f8f210d98d6fbad6.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Indian Carp\\train__Catla-Body (8).JPG",
+  "match_split": "train",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Catla_98_jpg.rf.11bbfa7027d43a2c7b202c0d9f02cde9.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_123_jpg.rf.05336239cad05901f47916f3f9cb4ce5.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 6,
+  "angle": -54
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\train__Indian Carp 49.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Grass Carp\\train__1c362fd9-c945-4941-b831-8d6e0a86bf22-280mm.jpg",
+  "match_split": "val",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 6
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\val__Catla_199_jpg.rf.3e3db9a9956321b24128c85ad33b245a.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Indian Carp\\val__Catla_40_jpg.rf.53b4f4fcbe0d41f991637bb8b14451e9.jpg",
+  "rot_split": "train",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Catla_95_jpg.rf.38c663209a9af059420dac6973dafe2a.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 8,
+  "angle": 90
+ },
+ {
+  "rotated": "data\\filtered\\train\\Jaguar Gapote\\train__Jaguar Gapote 17.jpg",
+  "rot_split": "train",
+  "rot_class": "Jaguar Gapote",
+  "match": "data\\filtered\\train\\Grass Carp\\train__67a55098-a3a6-4168-858f-ec26a7ab5976-950mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 39
+ },
+ {
+  "rotated": "data\\filtered\\train\\Jaguar Gapote\\train__Picture1285.jpg",
+  "rot_split": "train",
+  "rot_class": "Jaguar Gapote",
+  "match": "data\\filtered\\val\\Silver Barb\\train__Picture373.jpg",
+  "match_split": "val",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": 57
+ },
+ {
+  "rotated": "data\\filtered\\train\\Knifefish\\train__Picture100.jpg",
+  "rot_split": "train",
+  "rot_class": "Knifefish",
+  "match": "data\\filtered\\val\\Green Spotted Puffer\\train__Green Spotted Puffer 46.jpg",
+  "match_split": "val",
+  "match_class": "Green Spotted Puffer",
+  "dist": 10,
+  "angle": 30
+ },
+ {
+  "rotated": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 23.jpg",
+  "rot_split": "train",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 49.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 0,
+  "angle": -78
+ },
+ {
+  "rotated": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 49.jpg",
+  "rot_split": "train",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 23.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 0,
+  "angle": -45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Picture961.jpg",
+  "rot_split": "train",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Picture982.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 8,
+  "angle": 9
+ },
+ {
+  "rotated": "data\\filtered\\train\\Mudfish\\train__Mudfish 007.jpg",
+  "rot_split": "train",
+  "rot_class": "Mudfish",
+  "match": "data\\filtered\\test\\Grass Carp\\train__Rohu_16_jpg.rf.12d622d7d63042b964e6b12390ff62b9.jpg",
+  "match_split": "test",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -6
+ },
+ {
+  "rotated": "data\\filtered\\train\\Pangasius\\train__Picture678.jpg",
+  "rot_split": "train",
+  "rot_class": "Pangasius",
+  "match": "data\\filtered\\val\\Silver Barb\\train__Picture288.jpg",
+  "match_split": "val",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": -39
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture181.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Grass Carp\\train__77456-850mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 21
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture189.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Grass Carp\\train__78472-320mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": -42
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture195.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Silver Barb\\train__Tawes 43.jpg",
+  "match_split": "train",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture208.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Knifefish\\train__dfsdgsg.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -6
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture212.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Silver Barb\\train__Picture238.jpg",
+  "match_split": "train",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": -24
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture291.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Grass Carp\\train__0cf37016-088a-43f6-a51e-e8e54268fe39-390mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 3
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Picture402.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\test\\Gourami\\train__Gourami 7.jpg",
+  "match_split": "test",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 27
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Barb\\train__Tawes 5.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Grass Carp\\train__127778-780mm.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_130_jpg.rf.ddbeef442b0fe1fe707e6832d63f3a82.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__Silver-Body (18).JPG",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -48
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_131_jpg.rf.0a7144e7bb1587a28c6764413471379b.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__Silver-Body (1).JPG",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -90
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_164_jpg.rf.9325389e722c3b72af0c659c8ff74622.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Tilapia\\train__Tilapia 26.jpg",
+  "match_split": "train",
+  "match_class": "Tilapia",
+  "dist": 8,
+  "angle": -15
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_165_jpg.rf.c512feb2846343dc582a10f202ef5b28.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Tilapia\\train__Tilapia 26.jpg",
+  "match_split": "train",
+  "match_class": "Tilapia",
+  "dist": 8,
+  "angle": 75
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_175_jpg.rf.9f332fdc516242f936b7dd335f3ddea3.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\val\\Silver Carp\\train__SilverCarp_176_jpg.rf.661d1505ed980e742f779946348c6bc1.jpg",
+  "match_split": "val",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -87
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_185_jpg.rf.75f9892ea41043bba9fe6fe91e94c19b.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 21.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -66
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_190_jpg.rf.088fb0efade39ae495d248bfdfc2e98e.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\test\\Silver Carp\\train__SilverCarp_99_jpg.rf.22cdefd3a0bfa09cdb44f0b19c1aee09.jpg",
+  "match_split": "test",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": 75
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_60_jpg.rf.414d548c3874e6b7ae257c9f46406ebb.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\test\\Gourami\\train__Picture112.jpg",
+  "match_split": "test",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_70_jpg.rf.562276138c9b85440825eec04d7d61bf.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_81_jpg.rf.90b8f1eb72047f6578f7dc5b9634069d.jpg",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -84
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_71_jpg.rf.58c64fff915250a5fddf489baf700a2b.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_81_jpg.rf.90b8f1eb72047f6578f7dc5b9634069d.jpg",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": 6
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_90_jpg.rf.cb5511e84292d0239355ac0adf49ab8d.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__Silver-Body (6).JPG",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -30
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_91_jpg.rf.776071121ce6f69e0ba65777541f7a40.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__Silver-Body (6).JPG",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": 60
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Perch\\train__Picture57.jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Perch",
+  "match": "data\\filtered\\train\\Knifefish\\train__jhkjhkjhk.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -45
+ },
+ {
+  "rotated": "data\\filtered\\train\\Silver Perch\\train__silver perch (100).jpg",
+  "rot_split": "train",
+  "rot_class": "Silver Perch",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture175.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": 30
+ },
+ {
+  "rotated": "data\\filtered\\train\\Snakehead\\train__SnakeHead 46.jpg",
+  "rot_split": "train",
+  "rot_class": "Snakehead",
+  "match": "data\\filtered\\val\\Gourami\\train__Picture162.jpg",
+  "match_split": "val",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": 63
+ },
+ {
+  "rotated": "data\\filtered\\train\\Tilapia\\train__1532825109_141.101.69.203-4536886.jpeg",
+  "rot_split": "train",
+  "rot_class": "Tilapia",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture110.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": 30
+ },
+ {
+  "rotated": "data\\filtered\\val\\Catfish\\train__31c9b2ec-01bc-49be-85d8-210afd4b6b6f-0mm.jpg",
+  "rot_split": "val",
+  "rot_class": "Catfish",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture229.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -24
+ },
+ {
+  "rotated": "data\\filtered\\val\\Grass Carp\\train__CommonCarp_4_jpg.rf.fee3cb785611da434c1b2c6ec332f9bb.jpg",
+  "rot_split": "val",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_181_jpg.rf.604e4bc0cff445010b269588a3cd7e24.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 6,
+  "angle": 6
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\train__Catla_10_jpg.rf.7a4bf4467e1abec18429a01a5072b581.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture231.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -60
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\train__Catla_197_jpg.rf.0e890cf4df4505127449f41a1b76a492.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -27
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\train__Catla_25_jpg.rf.3c4c106fcbaa8eb53ac39edfee5fd2ce.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 2.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\train__Catla_26_jpg.rf.6c2bb620e00260bd9f37fe814a1ea89b.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 2.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": -33
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\train__Catla_95_jpg.rf.38c663209a9af059420dac6973dafe2a.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_123_jpg.rf.05336239cad05901f47916f3f9cb4ce5.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 6,
+  "angle": -84
+ },
+ {
+  "rotated": "data\\filtered\\val\\Indian Carp\\val__Catla_115_jpg.rf.2239f328a37f09a2fbe8c970e1af6917.jpg",
+  "rot_split": "val",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Catfish\\train__7f588e3a-f6d5-4e00-9296-8ab04f45dea4-0mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": 27
+ },
+ {
+  "rotated": "data\\filtered\\val\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 33.jpg",
+  "rot_split": "val",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 23.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 0,
+  "angle": -69
+ },
+ {
+  "rotated": "data\\filtered\\val\\Long-Snouted Pipefish\\train__Picture870.jpg",
+  "rot_split": "val",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\test\\Janitor Fish\\train__Picture325.jpg",
+  "match_split": "test",
+  "match_class": "Janitor Fish",
+  "dist": 10,
+  "angle": 12
+ },
+ {
+  "rotated": "data\\filtered\\val\\Long-Snouted Pipefish\\train__Picture900.jpg",
+  "rot_split": "val",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\val\\Silver Barb\\train__Picture235.jpg",
+  "match_split": "val",
+  "match_class": "Silver Barb",
+  "dist": 10,
+  "angle": -21
+ },
+ {
+  "rotated": "data\\filtered\\val\\Mosquito Fish\\train__Picture585.jpg",
+  "rot_split": "val",
+  "rot_class": "Mosquito Fish",
+  "match": "data\\filtered\\train\\Catfish\\train__0b17caaa-b3a0-4302-a59b-4b02da660189-1200mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 8,
+  "angle": -36
+ },
+ {
+  "rotated": "data\\filtered\\val\\Silver Carp\\train__SilverCarp_110_jpg.rf.a760a8c57612d13b51da6429743639dc.jpg",
+  "rot_split": "val",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_140_jpg.rf.a9806dc48181733fa74913e9bd6f99aa.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\val\\Silver Carp\\train__SilverCarp_180_jpg.rf.01085415b2b757f3e6f20ca9795c4baf.jpg",
+  "rot_split": "val",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Big Head Carp\\train__Big Head Carp 130.jpg",
+  "match_split": "train",
+  "match_class": "Big Head Carp",
+  "dist": 10,
+  "angle": -72
+ },
+ {
+  "rotated": "data\\filtered\\test\\Black Spotted Barb\\train__Picture149.jpg",
+  "rot_split": "test",
+  "rot_class": "Black Spotted Barb",
+  "match": "data\\filtered\\train\\Black Spotted Barb\\val__Picture122.jpg",
+  "match_split": "train",
+  "match_class": "Black Spotted Barb",
+  "dist": 10,
+  "angle": -48
+ },
+ {
+  "rotated": "data\\filtered\\test\\Glass Perchlet\\train__Glass Perchlet 5.jpg",
+  "rot_split": "test",
+  "rot_class": "Glass Perchlet",
+  "match": "data\\filtered\\train\\Catfish\\train__0b17caaa-b3a0-4302-a59b-4b02da660189-1200mm.jpg",
+  "match_split": "train",
+  "match_class": "Catfish",
+  "dist": 10,
+  "angle": -84
+ },
+ {
+  "rotated": "data\\filtered\\test\\Gold Fish\\train__CommonCarp_176_jpg.rf.44827c09c40b3b6e8e648fdf00cc0284.jpg",
+  "rot_split": "test",
+  "rot_class": "Gold Fish",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_181_jpg.rf.604e4bc0cff445010b269588a3cd7e24.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 8,
+  "angle": -9
+ },
+ {
+  "rotated": "data\\filtered\\test\\Grass Carp\\train__CommonCarp_198_jpg.rf.b40a19970a73809627e8f8bb136e2cd5.jpg",
+  "rot_split": "test",
+  "rot_class": "Grass Carp",
+  "match": "data\\filtered\\train\\Grass Carp\\train__CommonCarp_61_jpg.rf.e7106c930eef3bc9db7a86a168625539.jpg",
+  "match_split": "train",
+  "match_class": "Grass Carp",
+  "dist": 6,
+  "angle": 6
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_145_jpg.rf.c6d7e685d2baa68f5dc079fe18822e27.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Gourami\\train__Gourami 80.jpg",
+  "match_split": "train",
+  "match_class": "Gourami",
+  "dist": 10,
+  "angle": -3
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_28_jpg.rf.064c63c98364e975e1d408bce4c7ff0c.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 2.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 27
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_30_jpg.rf.b32f065ddaccc9b90f5d3b5f12573520.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 2.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 57
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_35_jpg.rf.375fbed3b73c971e227f8fa76313e8c7.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Catla_95_jpg.rf.38c663209a9af059420dac6973dafe2a.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 8,
+  "angle": 30
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_38_jpg.rf.49153c6c9853f5f0e9b4e872701884f5.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Catla_95_jpg.rf.38c663209a9af059420dac6973dafe2a.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 8,
+  "angle": 60
+ },
+ {
+  "rotated": "data\\filtered\\test\\Indian Carp\\train__Catla_8_jpg.rf.1af6aef2efec015d94feefadfef308c3.jpg",
+  "rot_split": "test",
+  "rot_class": "Indian Carp",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture231.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 10,
+  "angle": -90
+ },
+ {
+  "rotated": "data\\filtered\\test\\Long-Snouted Pipefish\\train__Picture813.jpg",
+  "rot_split": "test",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 23.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 4,
+  "angle": 48
+ },
+ {
+  "rotated": "data\\filtered\\test\\Long-Snouted Pipefish\\train__Picture951.png",
+  "rot_split": "test",
+  "rot_class": "Long-Snouted Pipefish",
+  "match": "data\\filtered\\test\\Grass Carp\\train__Carp 12.jpg",
+  "match_split": "test",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 90
+ },
+ {
+  "rotated": "data\\filtered\\test\\Mosquito Fish\\train__Picture573.jpg",
+  "rot_split": "test",
+  "rot_class": "Mosquito Fish",
+  "match": "data\\filtered\\train\\Long-Snouted Pipefish\\train__Long-Snouted Pipefish 2.jpg",
+  "match_split": "train",
+  "match_class": "Long-Snouted Pipefish",
+  "dist": 10,
+  "angle": 45
+ },
+ {
+  "rotated": "data\\filtered\\test\\Silver Barb\\train__Picture366.jpg",
+  "rot_split": "test",
+  "rot_class": "Silver Barb",
+  "match": "data\\filtered\\train\\Knifefish\\train__Picture110.jpg",
+  "match_split": "train",
+  "match_class": "Knifefish",
+  "dist": 8,
+  "angle": -78
+ },
+ {
+  "rotated": "data\\filtered\\test\\Silver Carp\\train__SilverCarp_181_jpg.rf.71240988aa1128d53db7f28dfa67e6d7.jpg",
+  "rot_split": "test",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Big Head Carp\\train__Big Head Carp 130.jpg",
+  "match_split": "train",
+  "match_class": "Big Head Carp",
+  "dist": 10,
+  "angle": 18
+ },
+ {
+  "rotated": "data\\filtered\\test\\Silver Carp\\train__SilverCarp_186_jpg.rf.200366caef3c0ff90ba1e0075758b2e5.jpg",
+  "rot_split": "test",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\val\\Indian Carp\\train__Indian Carp 21.jpg",
+  "match_split": "val",
+  "match_class": "Indian Carp",
+  "dist": 10,
+  "angle": 24
+ },
+ {
+  "rotated": "data\\filtered\\test\\Silver Carp\\train__SilverCarp_191_jpg.rf.3554e4da3434ca18d990a343658ce06c.jpg",
+  "rot_split": "test",
+  "rot_class": "Silver Carp",
+  "match": "data\\filtered\\train\\Silver Carp\\train__SilverCarp_98_jpg.rf.d0136794c8eead8e5624a5ff2322b5a1.jpg",
+  "match_split": "train",
+  "match_class": "Silver Carp",
+  "dist": 10,
+  "angle": -15
+ },
+ {
+  "rotated": "data\\filtered\\test\\Tilapia\\train__1354263479_182.52.96.44-9397992.jpeg",
+  "rot_split": "test",
+  "rot_class": "Tilapia",
+  "match": "data\\filtered\\test\\Grass Carp\\train__664e0349-0fe2-4893-8709-dfcd948f0a28-230mm.jpg",
+  "match_split": "test",
+  "match_class": "Grass Carp",
+  "dist": 10,
+  "angle": 42
+ }
+]

@@ -1,0 +1,134 @@
+{
+ "holm": [
+  [
+   "efficientnet_b0-full-strong",
+   "baseline-logreg",
+   65,
+   31,
+   0.0006747185703333388,
+   0.004723029992333371
+  ],
+  [
+   "efficientnet_b0-full-strong",
+   "mobilenet_v2-lastblock",
+   63,
+   32,
+   0.001924347777526304,
+   0.011546086665157825
+  ],
+  [
+   "efficientnet_b0-full-strong",
+   "mobilenet_v2-full-strong",
+   50,
+   29,
+   0.023819792858001267,
+   0.11909896429000633
+  ],
+  [
+   "efficientnet_b0-full-strong",
+   "resnet50-full-strong",
+   30,
+   36,
+   0.5385827752459464,
+   1.0
+  ],
+  [
+   "baseline-logreg",
+   "resnet50-lastblock",
+   42,
+   55,
+   0.22287765458337627,
+   0.7064422122406565
+  ],
+  [
+   "baseline-logreg",
+   "efficientnet_b0-lastblock",
+   51,
+   45,
+   0.6100682661051768,
+   1.0
+  ],
+  [
+   "baseline-logreg",
+   "mobilenet_v2-full-strong",
+   33,
+   46,
+   0.17661055306016413,
+   0.7064422122406565
+  ],
+  [
+   "baseline-logreg",
+   "resnet50-full-strong",
+   25,
+   65,
+   2.966452922520188e-05,
+   0.00023731623380161503
+  ]
+ ],
+ "ci": {
+  "mobilenet_v2-lastblock": [
+   0.8524680603948896,
+   0.8966318234610917,
+   0.8302461975138173,
+   0.881167729180803
+  ],
+  "efficientnet_b0-lastblock": [
+   0.8385598141695703,
+   0.8873403019744484,
+   0.8160424737684374,
+   0.8686514165790326
+  ],
+  "resnet50-lastblock": [
+   0.8641114982578397,
+   0.9070847851335656,
+   0.8432252680378277,
+   0.8921411935221093
+  ],
+  "mobilenet_v2-full-strong": [
+   0.864082462253194,
+   0.9070847851335656,
+   0.8366565076113635,
+   0.8870087989909285
+  ],
+  "efficientnet_b0-full-strong": [
+   0.8908246225319396,
+   0.9291521486643438,
+   0.8726540421501316,
+   0.9180892775727881
+  ],
+  "resnet50-full-strong": [
+   0.8977932636469221,
+   0.9349593495934959,
+   0.8838305309044391,
+   0.9258389043967414
+  ],
+  "baseline-logreg": [
+   0.8478513356562137,
+   0.8931475029036005,
+   0.8238711784485269,
+   0.8738278739667009
+  ]
+ },
+ "n_test": {
+  "Big Head Carp": 29,
+  "Black Spotted Barb": 28,
+  "Catfish": 49,
+  "Climbing Perch": 23,
+  "Glass Perchlet": 57,
+  "Gold Fish": 30,
+  "Gourami": 43,
+  "Grass Carp": 180,
+  "Indian Carp": 37,
+  "Jaguar Gapote": 30,
+  "Janitor Fish": 41,
+  "Knifefish": 47,
+  "Mosquito Fish": 34,
+  "Mudfish": 24,
+  "Pangasius": 26,
+  "Silver Barb": 44,
+  "Silver Carp": 29,
+  "Silver Perch": 33,
+  "Snakehead": 35,
+  "Tilapia": 42
+ }
+}

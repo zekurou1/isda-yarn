@@ -1,0 +1,891 @@
+{
+ "reference_images": 14959,
+ "field_photos": 177,
+ "rows": [
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/10BlackSpottedBard_2024.jpeg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Catfish/c2ec2487-6b90-4e26-86ad-80ceb19d7875-1000mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/1BlackSpottedBard_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Glass Perchlet/Picture511.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/2BlackSpottedBard_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Big Head Carp/Big Head Carp 219.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/3BlackSpottedBard_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/CommonCarp_17_jpg.rf.dd2132b6d4a9ba57dd1c9d72ce0ce774.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/4BlackSpottedBarb_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture64.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/5BlackSpottedBard_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Mudfish/Picture122.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/6BlackSpottedBard_2024.jpeg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/CommonCarp_3_jpg.rf.a17408e700f8f9af3e758a4904ee629c.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/7BlackSpottedBard_2026.jpeg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/106560-430mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/8BlackSpottedBarb_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1236.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Black Spotted Barb/9BlackSpottedBard_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Grass Carp/Mori_127_jpg.rf.92899b559b2118ed860c0897f481001c.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/10GoldFish_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Pangasius/Picture723.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/1GoldFish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Picture203.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/2GoldFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Janitor Fish/Picture288.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/3GoldFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mosquito Fish/Picture421.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/4GoldFish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Grass Carp/105063-320mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/5GoldFish_2023.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Indian Carp/Catla_15_jpg.rf.f05c4a46181b6fdef8b4ed766a1a2304.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/6GoldFish_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Big Head Carp/Big Head Carp 11.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/7GoldFish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Jaguar Gapote/Picture1137.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/8GoldFish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/Mori_142_jpg.rf.a410fa39a94fe7e985a370f45eab5418.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gold Fish/9GoldFish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Janitor Fish/Picture345.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/10Gourami_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Big Head Carp/Big Head Carp 68.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/1Gourami_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Mudfish/mudfish (75).jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/2Gourami_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Catfish/7679f62d-991b-44ad-a0b7-a6e6efafe5cb-500mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/3Gourami_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 44.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/4Gourami_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Glass Perchlet/Picture511.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/5Gourami_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Grass Carp/eb8282cd-c313-4a2a-9682-43ac51cfd41c-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/6Gourami_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Glass Perchlet/Picture462.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/7Gourami_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Grass Carp/c1a2e2ae-2281-407d-8dfc-6924a5c9c149-380mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/8Gourami_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Climbing Perch/Climbing perch 003.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Gourami/9Gourami_2024.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Climbing Perch/Climbing perch 30.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/10JaguarGuapote_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mudfish/Mudfish 11.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/1JaguarGuapote_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Indian Carp/Catla_93_jpg.rf.ed96cec69905c8330a65e9f8b27f53ad.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/2JaguarGuapote_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/test/Mosquito Fish/Picture446.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/3JaguarGuapote_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Glass Perchlet/Picture676.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/4JaguarGuapote_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/test/Indian Carp/Catla_84_jpg.rf.dfd42703cac44ab97c08d8742b6f4afd.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/5JaguarGuapote_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 144.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/6JaguarGuapote_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/d66375b4-3716-4013-b0f4-17db3bd2d503-190mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/8JaguarGuapote_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Carp/SilverCarp_163_jpg.rf.fc7dcada31d4a409a46d8d5deef14c17.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Jaguar Gapote/9JaguardGuapote_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/112520-720mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/10JanitorFish_2024.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1162.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/1JanitorFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/106877-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/2JanitorFish_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Glass Perchlet/Picture636.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/3JanitorFish_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Mudfish/Mudfish 29.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/4JanitorFish_2026.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Indian Carp/Indian Carp 41.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/5JanitorFish_2023.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Tilapia/Picture40.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/6JanitorFish_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Janitor Fish/Picture330.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/7JanitorFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Jaguar Gapote/Jaguar Gapote 41.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Janitor Fish/8JanitorFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 110.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/10KnifeFish_2023.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Grass Carp/04b9681d-ffb0-4a79-962c-b156b4462b20-320mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/1KnifeFish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Black Spotted Barb/Picture18.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/2KnifeFish_2024.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/Rohu_42_jpg.rf.ebf04ad9fff7b17138fef0b5204f9149.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/3KnifeFish_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Catfish/a1b80c82-9df7-4d84-bc75-a009b8fbde95-1580mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/4KnifeFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Glass Perchlet/Picture492.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/5KnifeFish_2022.jpeg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Glass Perchlet/Picture533.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/6KnifeFish_2022.jpeg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/23709-1140mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/7KnifeFish_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Silver Perch/silver perch (44).jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/8KnifeFish_2026.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Grass Carp/Rohu_97_jpg.rf.cfdeada07526a5bad3d33ec45c36767a.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Knifefish/9KnifeFish_2025.jpeg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 109.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/10MosquitoFish_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/57845-960mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/1MosquitoFish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Black Spotted Barb/Picture18.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/2MosquitoFish_2026.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Grass Carp/522082e7-9215-48ee-82b6-7b039c2c9e18-980mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/3MosquitoFish_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Glass Perchlet/Picture396.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/4MosquitoFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Pangasius/Picture664.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/5MosquitoFish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 171.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/6MosquitoFish_2024.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/test/Catfish/4f115f7a-c61b-40cc-98d7-f125aa741d40-520mm.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/7MosquitoFish_2026.jpg",
+   "min_bits": 0,
+   "nearest": "data/original20/train/Mosquito Fish/Picture578.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/8MosquitoFish_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture46.jpg"
+  },
+  {
+   "file": "field-photos/Aquarium Fish/Mosquito Fish/9MosquitoFish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Grass Carp/Carp 23.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/10BigHeadCarp_2024.jpg",
+   "min_bits": 10,
+   "nearest": "data/original20/train/Mosquito Fish/Picture606.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/1BigHeadCarp_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Snakehead/Picture69.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/2BigHeadCarp_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Jaguar Gapote/Picture1227.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/3BigHeadCarp_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Climbing Perch/climbing perch (50).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/4BigHeadCarp_2025.jpg",
+   "min_bits": 10,
+   "nearest": "data/original20/train/Gourami/Gourami 101.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/5BigHeadCarp_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Gold Fish/Gold Fish 25.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/6BigHeadCarp_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/test/Gold Fish/Gold Fish 40.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/7BigHeadCarp_2025.jpg",
+   "min_bits": 20,
+   "nearest": "data/original20/test/Grass Carp/d9b65934-be8c-4a75-af7a-66f81a4cc0d8-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/8BigHeadCarp_2023.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Silver Perch/Silver Perch 34.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Big Head Carp/9BigHeadCarp_2023.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Glass Perchlet/Picture656.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/10Catfish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Gourami/Picture44.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/1Catfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Silver Barb/Tawes 17.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/2Catfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture73.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/3Catfish_2024.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Picture4.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/4Catfish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Carp/SilverCarp_19_jpg.rf.6295a6ec7012bfca7895f70b63adb152.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/5Catfish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Mudfish/Picture61.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/6Catfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mudfish/Picture73.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/7Catfish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Catfish/Catfish 3.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/8Catfish_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Indian Carp/Catla_76_jpg.rf.34592ea851a7ad9a02b2cd8af0a9ae5f.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Catfish/9Catfish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/CommonCarp_52_jpg.rf.b22fde443dc97da546185a67f307977d.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/10ClimbingPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/b2fdc92b-9aff-4f51-94bb-39aeec3bbfdd-960mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/1ClimbingPerch_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Silver Barb/Tawes 48.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/2ClimbingPerch_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Pangasius/Picture707.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/3ClimbingPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Black Spotted Barb 32.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/4ClimbingPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/c811bb28-75ca-4510-877d-ab5575325690-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/5ClimbingPerch_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Pangasius/Picture703.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/6ClimbingPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Glass Perchlet/Picture644.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/7ClimbingPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Picture159.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/8ClimbingPerch_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Climbing Perch/Climbing perch 30.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Climbing Perch/9ClimbingPerch_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Big Head Carp/Big Head Carp 101.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/10GrassCarp_2026.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Silver Perch/silver perch (100).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/1GrassCarp_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Glass Perchlet/Picture557.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/2GrassCarp_2026.jpeg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Black Spotted Barb/Picture61.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/3GrassCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Grass Carp/Carp 14.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/4GrassCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/123881-940mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/5GrassCarp_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Catfish/0c8ed560-4ead-41a1-b9a2-fb9f44670ce6-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/6GrassCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Glass Perchlet/Picture632.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/7GrassCarp_2023.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Glass Perchlet/Picture333.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/8GrassCarp_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/Mori_168_jpg.rf.e8ab833edb4942c081378a86978de46c.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Grass Carp/9GrassCarp_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/test/Grass Carp/2cf50328-8ad6-498e-87d9-fe869e3f5c03-370mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/10IndianCarp_2022.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Knifefish/Picture176.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/1IndianCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Silver Perch/silver perch (90).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/2IndianCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mosquito Fish/Picture535.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/3IndianCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Big Head Carp/Big Head Carp 199.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/4IndianCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Grass Carp/CommonCarp_146_jpg.rf.4e08b9b1cefd2b954269f4828b69b658.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/5IndianCarp_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Mosquito Fish/Mosquito Fish 11.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/6IndianCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Indian Carp/Catla_47_jpg.rf.814db06f0f8065eca48f0be6a26f3c6a.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/7IndianCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Barb/Picture296.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/8IndianCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Black Spotted Barb/Black Spotted Barb 22.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Indian Carp/9IndianCarp_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1132.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/10Mudfish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Silver Barb/Picture333.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/1Mudfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Black Spotted Barb 3.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/2Mudfish_2024.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Tilapia/Picture103.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/3Mudfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 59.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/4Mudfish_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Indian Carp/Indian Carp 30.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/5Mudfish_2025.jpg",
+   "min_bits": 20,
+   "nearest": "data/original20/test/Grass Carp/2954a3bc-5ee0-4c7c-9c9b-08424f4268f1-410mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/6Mudfish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Climbing Perch/climbing perch (13).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/7Mudfish_2025.jpg",
+   "min_bits": 20,
+   "nearest": "data/original20/test/Catfish/3ee6a741-5746-41c1-adec-54c40d8f7b90-400mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/8Mudfish_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Barb/Picture207.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Mudfish/9Mudfish_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 211.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/10Pangasius_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1310.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/1Pangasius_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Picture78.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/2Pangasius_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 60.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/3Pangasius_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/38e737e2-e0a4-4313-91d6-df35fce6d3ec-900mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/4Pangasius_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Grass Carp/c811bb28-75ca-4510-877d-ab5575325690-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/5Pangasius_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/CommonCarp_119_jpg.rf.2c531cc48381bcf8fa790d95552b6045.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/6Pangasius_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/03e05cb5-be61-436b-89fe-ab9a0f42094c-350mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/7Pangasius_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mudfish/Mudfish 47.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/8Pangasius_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Grass Carp/107479-840mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Pangasius/9Pangasius_2025.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Gold Fish/Goldfish 108.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/10SilverBarb_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 169.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/1SilverBarb_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Mudfish/Picture118.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/2SilverBarb_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Catfish/86066-850mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/3SilverBarb_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Gourami/Picture51.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/4SilverBarb_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 156.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/5SilverBarb_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Catfish/01376ef0-db00-465e-ad66-e3a3a2b057d0-950mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/6SilverBarb_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Barb/Picture131.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/7SilverBarb_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Picture130.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/8SilverBarb_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Silver Barb/Picture295.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Barb/9SilverBarb_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Climbing Perch/Climbing perch 54.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/10SilverPerch_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1172.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/1SilverPerch_2024.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Black Spotted Barb 47.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/2SilverPerch_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/107246-650mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/3SilverPerch_2026.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Silver Perch/Picture37.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/5SilverPerch_2024.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Glass Perchlet/Picture404.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/6SilverPerch_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture74.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/7SilverPerch_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture74.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/8SilverPerch_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Catfish/4f115f7a-c61b-40cc-98d7-f125aa741d40-520mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Perch/9SilverPerch_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/8c8475e0-8cee-49ae-8f3b-0d6d2c2cb1eb-0mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/10Snakehead_2024.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Gourami/Gourami 86.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/1Snakehead_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/Grass-Body (2).JPG"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/2Snakehead_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Knifefish/Picture214.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/3Snakehead_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/CommonCarp_193_jpg.rf.6bc6204c6e89e93b06d7ff99d5839d03.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/4Snakehead_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Pangasius/Picture776.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/5Snakehead_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Snakehead/SnakeHead 53.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/6Snakehead_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Gold Fish/Goldfish 104.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/7Snakehead_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Catfish/f4b30e73-55cb-4f86-9f49-9c2673bb4f3b-1000mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/8Snakehead_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 159.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Snakehead/9Snakehead_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Knifefish/Picture1.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/10Tilapia_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Tilapia/Picture81.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/1Tilapia_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Climbing Perch/climbing perch (18).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/2Tilapia_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Snakehead/SnakeHead 91.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/3Tilapia_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Pangasius/Pangasius 32.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/4Tilapia_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Mudfish/Picture17.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/5Tilapia_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Tilapia/Picture100.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/6Tilapia_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Barb/Picture192.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/7Tilapia_2026.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Catfish/Catfish 45.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/8Tilapia_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Pangasius/Picture731.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Tilapia/9Tilapia_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 2.jpg"
+  }
+ ]
+}

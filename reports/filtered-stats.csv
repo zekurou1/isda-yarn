@@ -1,0 +1,67 @@
+class,split,images,unreadable,mean_w,mean_h
+Big Head Carp,train,133,0,488,272
+Big Head Carp,val,29,0,629,377
+Big Head Carp,test,29,0,718,444
+Black Spotted Barb,train,132,0,397,228
+Black Spotted Barb,val,28,0,302,171
+Black Spotted Barb,test,28,0,326,197
+Catfish,train,226,0,535,321
+Catfish,val,49,0,586,309
+Catfish,test,49,0,585,310
+Climbing Perch,train,105,0,589,420
+Climbing Perch,val,23,0,630,447
+Climbing Perch,test,23,0,625,511
+Glass Perchlet,train,265,0,279,165
+Glass Perchlet,val,57,0,298,194
+Glass Perchlet,test,57,0,289,183
+Gold Fish,train,141,0,437,331
+Gold Fish,val,30,0,402,290
+Gold Fish,test,30,0,377,308
+Gourami,train,201,0,393,246
+Gourami,val,43,0,346,214
+Gourami,test,43,0,420,261
+Grass Carp,train,840,0,645,506
+Grass Carp,val,180,0,672,508
+Grass Carp,test,180,0,636,479
+Green Spotted Puffer,train,65,0,357,252
+Green Spotted Puffer,val,14,0,606,428
+Green Spotted Puffer,test,14,0,347,241
+Indian Carp,train,171,0,987,808
+Indian Carp,val,37,0,849,711
+Indian Carp,test,37,0,1274,973
+Jaguar Gapote,train,142,0,407,260
+Jaguar Gapote,val,30,0,406,264
+Jaguar Gapote,test,30,0,350,257
+Janitor Fish,train,190,0,429,312
+Janitor Fish,val,41,0,506,348
+Janitor Fish,test,41,0,311,199
+Knifefish,train,221,0,447,269
+Knifefish,val,47,0,370,218
+Knifefish,test,47,0,424,285
+Long-Snouted Pipefish,train,166,0,293,178
+Long-Snouted Pipefish,val,36,0,301,176
+Long-Snouted Pipefish,test,36,0,293,200
+Mosquito Fish,train,161,0,378,226
+Mosquito Fish,val,34,0,434,241
+Mosquito Fish,test,34,0,375,237
+Mudfish,train,114,0,618,403
+Mudfish,val,24,0,549,455
+Mudfish,test,24,0,464,293
+Pangasius,train,118,0,492,322
+Pangasius,val,26,0,482,322
+Pangasius,test,26,0,429,278
+Silver Barb,train,205,0,376,256
+Silver Barb,val,44,0,298,208
+Silver Barb,test,44,0,391,268
+Silver Carp,train,137,0,1801,1359
+Silver Carp,val,29,0,1267,1028
+Silver Carp,test,29,0,1110,931
+Silver Perch,train,151,0,498,341
+Silver Perch,val,33,0,591,386
+Silver Perch,test,33,0,710,595
+Snakehead,train,161,0,366,229
+Snakehead,val,35,0,398,223
+Snakehead,test,35,0,393,241
+Tilapia,train,199,0,663,418
+Tilapia,val,42,0,855,545
+Tilapia,test,42,0,784,499

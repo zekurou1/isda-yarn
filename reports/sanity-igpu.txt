@@ -1,0 +1,6 @@
+efficientnet_b0 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.242  val acc 0.479  val macro-F1 0.443  151s *
+best val macro-F1 0.443; saved runs\sanity-efficientnet_b0\best.pt
+resnet50 lastblock on privateuseone:0: 22 classes, 4244 train / 911 val images
+epoch  1  train acc 0.216  val acc 0.383  val macro-F1 0.397  228s *
+best val macro-F1 0.397; saved runs\sanity-resnet50\best.pt

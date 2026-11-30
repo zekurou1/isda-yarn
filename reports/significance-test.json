@@ -1,0 +1,35 @@
+{
+ "ref": "mobilenet_v2-lastblock",
+ "pairs": {
+  "efficientnet_b0-lastblock": {
+   "ref_only_right": 57,
+   "other_only_right": 34,
+   "p_value": 0.020584209038374265,
+   "acc_diff": 0.02524698133918768,
+   "acc_diff_95ci": [
+    0.005488474204171201,
+    0.046103183315038376
+   ]
+  },
+  "resnet50-lastblock": {
+   "ref_only_right": 56,
+   "other_only_right": 41,
+   "p_value": 0.1548157850344286,
+   "acc_diff": 0.016465422612513714,
+   "acc_diff_95ci": [
+    -0.004390779363336983,
+    0.03732162458836441
+   ]
+  },
+  "baseline-logreg": {
+   "ref_only_right": 38,
+   "other_only_right": 29,
+   "p_value": 0.3284320626971899,
+   "acc_diff": 0.009879253567508184,
+   "acc_diff_95ci": [
+    -0.007683863885839748,
+    0.027442371020856227
+   ]
+  }
+ }
+}

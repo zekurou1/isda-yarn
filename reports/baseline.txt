@@ -1,0 +1,5 @@
+C=0.01   val acc 0.878  val macro-F1 0.865
+C=0.1    val acc 0.887  val macro-F1 0.872
+C=1.0    val acc 0.881  val macro-F1 0.862
+C=10.0   val acc 0.868  val macro-F1 0.848
+best C=0.1: val acc 0.887, val macro-F1 0.872; wrote runs\baseline-logreg

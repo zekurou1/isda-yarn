@@ -1,0 +1,21 @@
+mobilenet_v2 lastblock on cpu: 22 classes, 6468 train / 2028 val images
+epoch  1  train acc 0.686  val acc 0.806  val macro-F1 0.808  293s *
+epoch  2  train acc 0.849  val acc 0.869  val macro-F1 0.868  247s *
+epoch  3  train acc 0.873  val acc 0.901  val macro-F1 0.889  226s *
+epoch  4  train acc 0.908  val acc 0.902  val macro-F1 0.895  233s *
+epoch  5  train acc 0.915  val acc 0.913  val macro-F1 0.906  224s *
+epoch  6  train acc 0.933  val acc 0.939  val macro-F1 0.933  225s *
+epoch  7  train acc 0.940  val acc 0.940  val macro-F1 0.935  224s *
+epoch  8  train acc 0.951  val acc 0.947  val macro-F1 0.943  225s *
+epoch  9  train acc 0.960  val acc 0.944  val macro-F1 0.939  225s
+epoch 10  train acc 0.961  val acc 0.949  val macro-F1 0.945  254s *
+epoch 11  train acc 0.966  val acc 0.952  val macro-F1 0.948  300s *
+epoch 12  train acc 0.969  val acc 0.957  val macro-F1 0.953  343s *
+epoch 13  train acc 0.967  val acc 0.952  val macro-F1 0.948  294s
+epoch 14  train acc 0.969  val acc 0.959  val macro-F1 0.956  294s *
+epoch 15  train acc 0.973  val acc 0.960  val macro-F1 0.957  296s *
+best val macro-F1 0.957; saved runs\leaky-mobilenet_v2\best.pt
+train exit 0
+leaky-mobilenet_v2                       acc 0.951  macro-F1 0.945     9.2 MB    17.8 ms/photo
+wrote reports\leaky\results-test.json and results-test.md
+eval exit 0

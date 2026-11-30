@@ -1,0 +1,2 @@
+# Field photos that are copies of Kaggle dataset images (perceptual hash 0 bits; reports/r20/field/field-leak.md)
+Aquarium Fish/Mosquito Fish/7MosquitoFish_2026.jpg

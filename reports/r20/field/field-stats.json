@@ -1,0 +1,65 @@
+{
+ "market": {
+  "n": 109,
+  "top1": 0.477,
+  "top1_ci95": [
+   0.385,
+   0.578
+  ],
+  "top3": 0.807,
+  "wrong_rejected": 0.421,
+  "right_rejected": 0.192,
+  "top1_mud_snake_merged": 0.56
+ },
+ "aquarium": {
+  "n": 67,
+  "top1": 0.687,
+  "top1_ci95": [
+   0.582,
+   0.791
+  ],
+  "top3": 0.836,
+  "wrong_rejected": 0.667,
+  "right_rejected": 0.087,
+  "top1_mud_snake_merged": 0.687
+ },
+ "all": {
+  "n": 176,
+  "top1": 0.557,
+  "top1_ci95": [
+   0.477,
+   0.631
+  ],
+  "top3": 0.818,
+  "wrong_rejected": 0.487,
+  "right_rejected": 0.143,
+  "top1_mud_snake_merged": 0.608
+ },
+ "predicted_counts": [
+  [
+   "Mudfish",
+   38
+  ],
+  [
+   "Silver Perch",
+   18
+  ],
+  [
+   "Pangasius",
+   17
+  ],
+  [
+   "Gold Fish",
+   11
+  ],
+  [
+   "Janitor Fish",
+   10
+  ],
+  [
+   "Black Spotted Barb",
+   9
+  ]
+ ],
+ "mudfish_predicted_but_not_mudfish": 28
+}

@@ -1,0 +1,15 @@
+{
+ "model": "efficientnet_b0",
+ "mode": "full",
+ "epochs": 30,
+ "batch": 32,
+ "lr": 0.01,
+ "device": "cuda",
+ "aug": "strong",
+ "data": "/kaggle/input/datasets/vincegaurano/isda-yarn-data-20/isda-yarn/data/filtered",
+ "out": "runs/efficientnet_b0-full-strong-seed1",
+ "seed": 1,
+ "workers": 2,
+ "no_pretrained": false,
+ "device_used": "cuda"
+}

@@ -1,0 +1,21 @@
+# Images are never published (Kaggle license and watermarks; field photos are the authors' own test set)
+data/
+field-photos/
+kaggle/*.zip
+kaggle/outputs/
+*.jpg
+*.jpeg
+*.heic
+
+# Model weights: only the app model is published (GitHub limit 100 MB per file; other runs total ~300 MB)
+runs/_old22/
+runs/**/best.pt
+runs/**/*.joblib
+!runs/efficientnet_b0-full-strong/best.pt
+
+# Local only
+.venv/
+__pycache__/
+.pytest_cache/
+_import-manifest.md
+runs/baseline-logreg/features.npz

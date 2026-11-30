@@ -1,0 +1,242 @@
+{
+ "results": {
+  "market": {
+   "photos": 109,
+   "species": 11,
+   "top1": 0.47706422018348627,
+   "top3": 0.8073394495412844,
+   "not_sure": 0.3119266055045872,
+   "acc_when_answered": 0.56,
+   "confident_wrong": 33
+  },
+  "aquarium": {
+   "photos": 67,
+   "species": 7,
+   "top1": 0.6865671641791045,
+   "top3": 0.835820895522388,
+   "not_sure": 0.26865671641791045,
+   "acc_when_answered": 0.8571428571428571,
+   "confident_wrong": 7
+  },
+  "all 20 species": {
+   "photos": 176,
+   "species": 18,
+   "top1": 0.5568181818181818,
+   "top3": 0.8181818181818182,
+   "not_sure": 0.29545454545454547,
+   "acc_when_answered": 0.6774193548387096,
+   "confident_wrong": 40
+  },
+  "out of list": {
+   "photos": 0,
+   "rejected": null
+  }
+ },
+ "mixups": [
+  [
+   "Snakehead",
+   "Mudfish",
+   9
+  ],
+  [
+   "Catfish",
+   "Mudfish",
+   7
+  ],
+  [
+   "Silver Perch",
+   "Pangasius",
+   4
+  ],
+  [
+   "Gourami",
+   "Silver Perch",
+   3
+  ],
+  [
+   "Janitor Fish",
+   "Gold Fish",
+   3
+  ],
+  [
+   "Big Head Carp",
+   "Snakehead",
+   3
+  ],
+  [
+   "Grass Carp",
+   "Mudfish",
+   3
+  ],
+  [
+   "Indian Carp",
+   "Mudfish",
+   3
+  ],
+  [
+   "Silver Barb",
+   "Silver Perch",
+   3
+  ],
+  [
+   "Tilapia",
+   "Silver Perch",
+   3
+  ],
+  [
+   "Gourami",
+   "Tilapia",
+   2
+  ],
+  [
+   "Mosquito Fish",
+   "Silver Perch",
+   2
+  ],
+  [
+   "Climbing Perch",
+   "Mudfish",
+   2
+  ],
+  [
+   "Grass Carp",
+   "Indian Carp",
+   2
+  ],
+  [
+   "Indian Carp",
+   "Grass Carp",
+   2
+  ],
+  [
+   "Silver Barb",
+   "Janitor Fish",
+   2
+  ],
+  [
+   "Tilapia",
+   "Mudfish",
+   2
+  ],
+  [
+   "Black Spotted Barb",
+   "Gourami",
+   1
+  ],
+  [
+   "Gold Fish",
+   "Silver Barb",
+   1
+  ],
+  [
+   "Gold Fish",
+   "Janitor Fish",
+   1
+  ],
+  [
+   "Gourami",
+   "Glass Perchlet",
+   1
+  ],
+  [
+   "Gourami",
+   "Climbing Perch",
+   1
+  ],
+  [
+   "Gourami",
+   "Snakehead",
+   1
+  ],
+  [
+   "Janitor Fish",
+   "Mudfish",
+   1
+  ],
+  [
+   "Janitor Fish",
+   "Tilapia",
+   1
+  ],
+  [
+   "Knifefish",
+   "Catfish",
+   1
+  ],
+  [
+   "Knifefish",
+   "Janitor Fish",
+   1
+  ],
+  [
+   "Mosquito Fish",
+   "Janitor Fish",
+   1
+  ],
+  [
+   "Big Head Carp",
+   "Mudfish",
+   1
+  ],
+  [
+   "Big Head Carp",
+   "Pangasius",
+   1
+  ],
+  [
+   "Big Head Carp",
+   "Tilapia",
+   1
+  ],
+  [
+   "Catfish",
+   "Pangasius",
+   1
+  ],
+  [
+   "Climbing Perch",
+   "Pangasius",
+   1
+  ],
+  [
+   "Climbing Perch",
+   "Tilapia",
+   1
+  ],
+  [
+   "Climbing Perch",
+   "Janitor Fish",
+   1
+  ],
+  [
+   "Climbing Perch",
+   "Silver Perch",
+   1
+  ],
+  [
+   "Grass Carp",
+   "Silver Perch",
+   1
+  ],
+  [
+   "Pangasius",
+   "Catfish",
+   1
+  ],
+  [
+   "Tilapia",
+   "Snakehead",
+   1
+  ],
+  [
+   "Tilapia",
+   "Pangasius",
+   1
+  ]
+ ],
+ "errors": [],
+ "excluded": [
+  "Aquarium Fish/Mosquito Fish/7MosquitoFish_2026.jpg"
+ ],
+ "threshold": 0.6398
+}

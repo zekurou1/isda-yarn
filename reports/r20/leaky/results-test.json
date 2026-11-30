@@ -1,0 +1,32 @@
+{
+ "leaky-mobilenet_v2": {
+  "accuracy": 0.9561621174524401,
+  "macro_f1": 0.9500568968918168,
+  "per_class_f1": {
+   "Big Head Carp": 0.9425287356321839,
+   "Black Spotted Barb": 0.95,
+   "Catfish": 0.9302325581395349,
+   "Climbing Perch": 0.90625,
+   "Glass Perchlet": 0.9673202614379085,
+   "Gold Fish": 1.0,
+   "Gourami": 0.9838709677419355,
+   "Grass Carp": 0.9767441860465116,
+   "Indian Carp": 0.9629629629629629,
+   "Jaguar Gapote": 0.9885057471264368,
+   "Janitor Fish": 0.957983193277311,
+   "Knifefish": 0.9465648854961832,
+   "Mosquito Fish": 0.9504950495049505,
+   "Mudfish": 0.8405797101449275,
+   "Pangasius": 0.96,
+   "Silver Barb": 0.96,
+   "Silver Carp": 1.0,
+   "Silver Perch": 0.954954954954955,
+   "Snakehead": 0.9032258064516129,
+   "Tilapia": 0.918918918918919
+  },
+  "size_mb": 9.2,
+  "parameters": 2249492,
+  "ms_per_photo_cpu": 13.7,
+  "images": 1209
+ }
+}

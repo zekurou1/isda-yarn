@@ -1,0 +1,7 @@
+{
+ "test_images": 1283,
+ "with_copy_in_train_or_val": 1218,
+ "without_copy": 65,
+ "acc_with_copy": 0.9540229885057471,
+ "acc_without_copy": 0.8923076923076924
+}
