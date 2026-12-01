@@ -1,6 +1,6 @@
 {
  "reference_images": 14959,
- "field_photos": 177,
+ "field_photos": 197,
  "rows": [
   {
    "file": "field-photos/Aquarium Fish/Black Spotted Barb/10BlackSpottedBard_2024.jpeg",
@@ -493,6 +493,56 @@
    "nearest": "data/original20/test/Big Head Carp/Big Head Carp 101.jpg"
   },
   {
+   "file": "field-photos/Market Fish/Glass Perchlet/10GlassPerchlet_2023.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Snakehead/SnakeHead 71.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/1GlassPerchlet_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Black Spotted Barb/Picture80.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/2GlassPerchlet_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Mosquito Fish/Picture428.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/3GlassPerchlet_2023.jpeg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 19.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/4GlassPerchlet_2025.jpeg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Silver Barb/Picture418.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/5GlassPerchlet_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Tilapia/GRS_6194-66846.jpeg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/6GlassPerchlet_2024.jpg",
+   "min_bits": 14,
+   "nearest": "data/original20/train/Jaguar Gapote/Picture1191.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/7GlassPerchlet_2024.jpg",
+   "min_bits": 12,
+   "nearest": "data/original20/train/Silver Perch/Picture117.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/8GlassPerchelt_2024.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Grass Carp/522082e7-9215-48ee-82b6-7b039c2c9e18-980mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/9GlassPerchlet_2023.jpeg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Silver Barb/Picture154.jpg"
+  },
+  {
    "file": "field-photos/Market Fish/Grass Carp/10GrassCarp_2026.jpg",
    "min_bits": 12,
    "nearest": "data/original20/train/Silver Perch/silver perch (100).jpg"
@@ -741,6 +791,56 @@
    "file": "field-photos/Market Fish/Silver Barb/9SilverBarb_2026.jpg",
    "min_bits": 16,
    "nearest": "data/original20/train/Climbing Perch/Climbing perch 54.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/10SilverCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Janitor Fish/Picture315.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/1SilverCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Grass Carp/ce2a1f53-1039-46f9-abb5-220860b91b2b-870mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/2SilverCarp_2025.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/train/Big Head Carp/Big Head Carp 171.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/3SilverCarp_2022.jpg",
+   "min_bits": 20,
+   "nearest": "data/original20/test/Catfish/111752-1670mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/4SilverCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/test/Catfish/106660-590mm.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/5SilverCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gourami/Gourami 31.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/6SilverCarp_2026.jpg",
+   "min_bits": 18,
+   "nearest": "data/original20/test/Silver Barb/Picture144.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/7SilverCarp_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Indian Carp/Catla_197_jpg.rf.0e890cf4df4505127449f41a1b76a492.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/8SilverCarp_2026.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Glass Perchlet/Picture605.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/9SilverCarp_2025.jpg",
+   "min_bits": 16,
+   "nearest": "data/original20/train/Gold Fish/Goldfish 017.jpg"
   },
   {
    "file": "field-photos/Market Fish/Silver Perch/10SilverPerch_2026.jpg",

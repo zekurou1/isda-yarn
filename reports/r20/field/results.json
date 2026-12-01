@@ -1,13 +1,13 @@
 {
  "results": {
   "market": {
-   "photos": 109,
-   "species": 11,
-   "top1": 0.47706422018348627,
-   "top3": 0.8073394495412844,
-   "not_sure": 0.3119266055045872,
-   "acc_when_answered": 0.56,
-   "confident_wrong": 33
+   "photos": 129,
+   "species": 13,
+   "top1": 0.4186046511627907,
+   "top3": 0.7596899224806202,
+   "not_sure": 0.31007751937984496,
+   "acc_when_answered": 0.4943820224719101,
+   "confident_wrong": 45
   },
   "aquarium": {
    "photos": 67,
@@ -19,13 +19,13 @@
    "confident_wrong": 7
   },
   "all 20 species": {
-   "photos": 176,
-   "species": 18,
-   "top1": 0.5568181818181818,
-   "top3": 0.8181818181818182,
-   "not_sure": 0.29545454545454547,
-   "acc_when_answered": 0.6774193548387096,
-   "confident_wrong": 40
+   "photos": 196,
+   "species": 20,
+   "top1": 0.5102040816326531,
+   "top3": 0.7857142857142857,
+   "not_sure": 0.29591836734693877,
+   "acc_when_answered": 0.6231884057971014,
+   "confident_wrong": 52
   },
   "out of list": {
    "photos": 0,
@@ -42,6 +42,16 @@
    "Catfish",
    "Mudfish",
    7
+  ],
+  [
+   "Silver Carp",
+   "Big Head Carp",
+   6
+  ],
+  [
+   "Glass Perchlet",
+   "Silver Perch",
+   5
   ],
   [
    "Silver Perch",
@@ -64,6 +74,11 @@
    3
   ],
   [
+   "Glass Perchlet",
+   "Pangasius",
+   3
+  ],
+  [
    "Grass Carp",
    "Mudfish",
    3
@@ -76,6 +91,11 @@
   [
    "Silver Barb",
    "Silver Perch",
+   3
+  ],
+  [
+   "Silver Carp",
+   "Pangasius",
    3
   ],
   [
@@ -211,6 +231,11 @@
   [
    "Climbing Perch",
    "Silver Perch",
+   1
+  ],
+  [
+   "Glass Perchlet",
+   "Snakehead",
    1
   ],
   [

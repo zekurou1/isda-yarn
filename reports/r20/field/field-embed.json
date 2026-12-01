@@ -89,7 +89,7 @@
   {
    "file": "field-photos/Aquarium Fish/Gold Fish/7GoldFish_2025.jpg",
    "cos": 0.4747,
-   "nearest": "data/filtered/test/Mudfish/train__Mudfish 9.jpg"
+   "nearest": "data/original20/train/Mudfish/Mudfish 9.jpg"
   },
   {
    "file": "field-photos/Aquarium Fish/Gold Fish/8GoldFish_2025.jpg",
@@ -484,12 +484,62 @@
   {
    "file": "field-photos/Market Fish/Climbing Perch/8ClimbingPerch_2025.jpg",
    "cos": 0.502,
-   "nearest": "data/original20/train/Climbing Perch/climbing perch (38).jpeg"
+   "nearest": "data/filtered/train/Climbing Perch/train__climbing perch (38).jpeg"
   },
   {
    "file": "field-photos/Market Fish/Climbing Perch/9ClimbingPerch_2025.jpg",
    "cos": 0.4891,
    "nearest": "data/filtered/val/Tilapia/train__DSC00922-3403485.jpeg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/10GlassPerchlet_2023.jpg",
+   "cos": 0.449,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (54).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/1GlassPerchlet_2026.jpg",
+   "cos": 0.395,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (54).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/2GlassPerchlet_2026.jpg",
+   "cos": 0.3626,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (54).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/3GlassPerchlet_2023.jpeg",
+   "cos": 0.3538,
+   "nearest": "data/filtered/test/Pangasius/train__Picture656.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/4GlassPerchlet_2025.jpeg",
+   "cos": 0.37,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (54).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/5GlassPerchlet_2025.jpg",
+   "cos": 0.4916,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (41).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/6GlassPerchlet_2024.jpg",
+   "cos": 0.4962,
+   "nearest": "data/filtered/train/Glass Perchlet/train__Picture623.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/7GlassPerchlet_2024.jpg",
+   "cos": 0.4332,
+   "nearest": "data/filtered/train/Pangasius/train__Pangasius 26.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/8GlassPerchelt_2024.jpg",
+   "cos": 0.4312,
+   "nearest": "data/filtered/train/Silver Perch/train__silver perch (54).jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Glass Perchlet/9GlassPerchlet_2023.jpeg",
+   "cos": 0.4427,
+   "nearest": "data/original20/test/Pangasius/Picture772.jpg"
   },
   {
    "file": "field-photos/Market Fish/Grass Carp/10GrassCarp_2026.jpg",
@@ -742,6 +792,56 @@
    "nearest": "data/filtered/val/Tilapia/train__DSC00922-3403485.jpeg"
   },
   {
+   "file": "field-photos/Market Fish/Silver Carp/10SilverCarp_2026.jpg",
+   "cos": 0.6136,
+   "nearest": "data/filtered/val/Pangasius/train__Picture675.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/1SilverCarp_2026.jpg",
+   "cos": 0.5414,
+   "nearest": "data/filtered/train/Silver Carp/train__Silver-Body (9).JPG"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/2SilverCarp_2025.jpg",
+   "cos": 0.6166,
+   "nearest": "data/filtered/train/Big Head Carp/train__Big Head Carp 177.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/3SilverCarp_2022.jpg",
+   "cos": 0.4772,
+   "nearest": "data/filtered/train/Big Head Carp/train__Big Head Carp 111.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/4SilverCarp_2026.jpg",
+   "cos": 0.4814,
+   "nearest": "data/filtered/val/Pangasius/train__Picture675.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/5SilverCarp_2026.jpg",
+   "cos": 0.6539,
+   "nearest": "data/filtered/train/Knifefish/train__sdasdsdad.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/6SilverCarp_2026.jpg",
+   "cos": 0.4692,
+   "nearest": "data/filtered/train/Big Head Carp/train__Big Head Carp 177.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/7SilverCarp_2025.jpg",
+   "cos": 0.4433,
+   "nearest": "data/filtered/test/Pangasius/train__Picture646.jpg"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/8SilverCarp_2026.jpg",
+   "cos": 0.6038,
+   "nearest": "data/filtered/train/Silver Carp/train__Silver-Body (34).JPG"
+  },
+  {
+   "file": "field-photos/Market Fish/Silver Carp/9SilverCarp_2025.jpg",
+   "cos": 0.5726,
+   "nearest": "data/filtered/train/Big Head Carp/train__Big Head Carp 176.jpg"
+  },
+  {
    "file": "field-photos/Market Fish/Silver Perch/10SilverPerch_2026.jpg",
    "cos": 0.5262,
    "nearest": "data/filtered/train/Silver Perch/train__Silver Perch 49.jpg"
@@ -834,7 +934,7 @@
   {
    "file": "field-photos/Market Fish/Snakehead/9Snakehead_2026.jpg",
    "cos": 0.526,
-   "nearest": "data/original20/train/Snakehead/SnakeHead 118.jpg"
+   "nearest": "data/filtered/train/Snakehead/train__SnakeHead 118.jpg"
   },
   {
    "file": "field-photos/Market Fish/Tilapia/10Tilapia_2025.jpg",
@@ -854,7 +954,7 @@
   {
    "file": "field-photos/Market Fish/Tilapia/3Tilapia_2026.jpg",
    "cos": 0.6687,
-   "nearest": "data/original20/train/Tilapia/DSC00922-3403485.jpeg"
+   "nearest": "data/filtered/val/Tilapia/train__DSC00922-3403485.jpeg"
   },
   {
    "file": "field-photos/Market Fish/Tilapia/4Tilapia_2026.jpg",
@@ -864,7 +964,7 @@
   {
    "file": "field-photos/Market Fish/Tilapia/5Tilapia_2025.jpg",
    "cos": 0.5968,
-   "nearest": "data/original20/train/Tilapia/DSC00922-3403485.jpeg"
+   "nearest": "data/filtered/val/Tilapia/train__DSC00922-3403485.jpeg"
   },
   {
    "file": "field-photos/Market Fish/Tilapia/6Tilapia_2026.jpg",
