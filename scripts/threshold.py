@@ -2,11 +2,11 @@
 
 Rule: the threshold keeps --keep (default 95%) of the validation photos the model gets right.
 Photos below it are answered "not sure / not in our list". When an out-of-list tuning folder
-is given (images of fish or things outside the 22 species), it also reports how many of those
+is given (images of fish or things outside the 20 species), it also reports how many of those
 the threshold rejects. Never uses the test split or the out-of-list test half.
 
 Writes config/app.json for the app.
-Usage: python scripts/threshold.py [--run runs/mobilenet_v2-lastblock] [--keep 0.95]
+Usage: python scripts/threshold.py [--run runs/efficientnet_b0-full-strong] [--keep 0.95]
                                    [--ood-tune data/out_of_list/tune]
 """
 import argparse
@@ -34,7 +34,7 @@ def pick_threshold(conf_correct, keep):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--run", default="runs/mobilenet_v2-lastblock")
+    ap.add_argument("--run", default="runs/efficientnet_b0-full-strong")
     ap.add_argument("--data", default="data/filtered")
     ap.add_argument("--keep", type=float, default=0.95)
     ap.add_argument("--ood-tune", default=None, help="folder of out-of-list images (any subfolders)")

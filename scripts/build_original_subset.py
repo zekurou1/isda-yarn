@@ -1,10 +1,10 @@
 """Leak experiment: Kaggle's ORIGINAL train/val/test folders, limited to our kept classes.
 
-Same 22 classes as the leak-free split, but the author's split with its cross-split
+Same 20 classes as the leak-free split, but the author's split with its cross-split
 duplicates left in. Training and scoring MobileNetV2 here shows how much the leak
 inflates accuracy. Hard links, data/raw untouched.
 
-Usage: python scripts/build_original_subset.py [--root data/raw] [--out data/original22]
+Usage: python scripts/build_original_subset.py [--root data/raw] [--out data/original20]
 """
 import argparse
 import json
@@ -20,7 +20,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", default="data/raw")
     ap.add_argument("--config", default="config/classes.json")
-    ap.add_argument("--out", default="data/original22")
+    ap.add_argument("--out", default="data/original20")
     args = ap.parse_args()
     keep = set(json.loads(Path(args.config).read_text(encoding="utf-8"))["keep"])
     out = Path(args.out)

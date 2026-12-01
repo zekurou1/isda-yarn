@@ -13,7 +13,7 @@ The same 64-bit pHash as the split check, computed on each field photo as stored
 
 ## Check 2: CNN features (`reports/r20/field_embed_check.py`)
 Cosine similarity of the app model's penultimate-layer features, which catches crops and resizes that a hash can miss.
-- Highest similarity: 0.869, the same excluded mosquito fish photo. The next 11 pairs (0.70 to 0.80, mostly jaguar gapote) were checked by eye in `field-embed-sheet.jpg`: all are different photos of the same species. The median across all photos is 0.54.
+- Highest similarity: 0.869, the same excluded mosquito fish photo. The next 11 pairs (0.70 to 0.80; 5 jaguar gapote, 2 mosquito fish, and 1 each of mudfish, knifefish, janitor fish and black spotted barb) were checked by eye in `field-embed-sheet.jpg`: all are different photos of the same species. The median across all photos is 0.54.
 
 ## Result
 176 of 177 field photos are not copies of the dataset images we hold. One exact copy was excluded. Limit: the raw 11 dropped classes were not in the reference set; they are not field-test classes, so this does not matter for the score.

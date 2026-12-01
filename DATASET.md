@@ -27,7 +27,7 @@ See `splits/split-seed42-counts.csv` (also Table I of the paper). Smallest: Clim
 ## Known limitations
 - The labels are the original author's. We found two noisy classes:
   - **Mudfish:** at least 9 of the 48 val and test images are not snakeheads (8 look like bowfin and 1 is a catfish), and 4 more are unclear (`reports/r20/mudfish-check.md`). "Mudfish" is also a common name for the North American bowfin.
-  - **Grass Carp:** the file names show that about half the class comes from other carp (Rohu 212, Mori 208, Common Carp 170 of 1,200 images). "Grass Carp" therefore means "grass carp or a similar carp".
+  - **Grass Carp:** the file names show that about half the class comes from other carp (Rohu 212, Mrigal ("Mori" in the file names) 208, Common Carp 170 of 1,200 images). "Grass Carp" therefore means "grass carp or a similar carp".
 - The **Gold Fish** class has 23 images with common-carp file names.
 - Some classes were photographed in a single setting. For example, Silver Carp and Indian Carp mostly show dead fish on the same lab tray, many of them rotated copies. Models can learn the setting instead of the species.
 - The images are web-collected and come from one source dataset.

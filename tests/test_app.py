@@ -11,9 +11,18 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from threshold import pick_threshold  # noqa: E402
 
-needs_model = pytest.mark.skipif(not (ROOT / "config" / "app.json").exists()
-                                 or not (ROOT / "runs" / "mobilenet_v2-lastblock" / "best.pt").exists(),
-                                 reason="trained model not present")
+def _app_model_present():
+    """True when the run named in config/app.json (the published app model) has its weights."""
+    cfg = ROOT / "config" / "app.json"
+    if not cfg.exists():
+        return False
+    import json
+    return (ROOT / json.loads(cfg.read_text(encoding="utf-8"))["run"] / "best.pt").exists()
+
+
+needs_model = pytest.mark.skipif(not _app_model_present(), reason="app model weights not present")
+needs_val_data = pytest.mark.skipif(not (ROOT / "data" / "filtered" / "val" / "Silver Carp").is_dir(),
+                                    reason="data/filtered not present (images are not published)")
 
 
 def test_pick_threshold_keeps_requested_share():
@@ -23,6 +32,7 @@ def test_pick_threshold_keeps_requested_share():
 
 
 @needs_model
+@needs_val_data
 def test_real_val_photo_answered_with_top3():
     from predictor import Predictor
     p = Predictor()
